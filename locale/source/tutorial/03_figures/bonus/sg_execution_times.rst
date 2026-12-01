@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**02:55.607** total execution time for 3 files **from tutorial/03_figures/bonus**:
+**02:12.343** total execution time for 3 files **from tutorial/03_figures/bonus**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_tutorial_03_figures_bonus_d_pbr.py` (``d_pbr.py``)
-     - 01:31.103
-     - 0.0
    * - :ref:`sphx_glr_tutorial_03_figures_bonus_g_orbit.py` (``g_orbit.py``)
-     - 01:23.961
+     - 01:08.374
+     - 0.0
+   * - :ref:`sphx_glr_tutorial_03_figures_bonus_d_pbr.py` (``d_pbr.py``)
+     - 01:03.519
      - 0.0
    * - :ref:`sphx_glr_tutorial_03_figures_bonus_e_labels.py` (``e_labels.py``)
-     - 00:00.543
+     - 00:00.451
      - 0.0

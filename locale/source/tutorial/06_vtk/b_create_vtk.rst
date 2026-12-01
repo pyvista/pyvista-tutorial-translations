@@ -89,7 +89,7 @@ Add point data
  .. code-block:: none
 
 
-    <vtkmodules.vtkCommonDataModel.vtkImageData(0x62a254f1d3c0) at 0x74d4f3ff59c0>
+    <vtkmodules.vtkCommonDataModel.vtkImageData(0x6391d3168a00) at 0x75aed53ef760>
 
 
 
@@ -176,7 +176,7 @@ Create ``vtkStructuredGrid``
  .. code-block:: none
 
 
-    <vtkmodules.vtkCommonDataModel.vtkStructuredGrid(0x62a255422ee0) at 0x74d4f106b340>
+    <vtkmodules.vtkCommonDataModel.vtkStructuredGrid(0x6391d2547210) at 0x75aea1e87820>
 
 
 
@@ -263,7 +263,7 @@ Plot with PyVista for simplicity
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.413 seconds)
+   **Total running time of the script:** (0 minutes 0.364 seconds)
 
 
 .. _sphx_glr_download_tutorial_06_vtk_b_create_vtk.py:

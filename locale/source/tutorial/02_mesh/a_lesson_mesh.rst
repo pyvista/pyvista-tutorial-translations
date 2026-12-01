@@ -65,11 +65,11 @@ You can create one by defining a 2D array of Cartesian coordinates like so:
  .. code-block:: none
 
 
-    array([[0.12152187, 0.16250158, 0.07483884],
-           [0.61782151, 0.9085455 , 0.05966901],
-           [0.76907582, 0.48868034, 0.96301646],
-           [0.33417932, 0.84435697, 0.02227799],
-           [0.02515886, 0.59869422, 0.2741326 ]])
+    array([[0.90197384, 0.36322179, 0.80203314],
+           [0.48978667, 0.43652276, 0.85305806],
+           [0.38689002, 0.71646535, 0.46121321],
+           [0.34940917, 0.51078429, 0.52836229],
+           [0.23220868, 0.44488508, 0.40652591]])
 
 
 
@@ -555,13 +555,13 @@ Pass numpy array of points (n by 3) to PolyData
       content: "\00b7";
       padding: 0 6px;
     }
-    </style><pre class='pv-text-repr-fallback'>PolyData (0x74d51a9d4820)
+    </style><pre class='pv-text-repr-fallback'>PolyData (0x75aea2f095a0)
       N Cells:    100
       N Points:   100
       N Strips:   0
-      X Bounds:   7.113e-03, 9.743e-01
-      Y Bounds:   5.364e-03, 9.990e-01
-      Z Bounds:   3.645e-03, 9.860e-01
+      X Bounds:   1.615e-02, 9.920e-01
+      Y Bounds:   8.838e-03, 9.962e-01
+      Z Bounds:   9.202e-03, 9.794e-01
       N Arrays:   0</pre><div class='pv-wrap' style='display:none'><div class='pv-header'><span class='pv-logo'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
       <defs>
         <linearGradient id="pv-pd-g1" x1="0" y1="0" x2="1" y2="1">
@@ -600,7 +600,7 @@ Pass numpy array of points (n by 3) to PolyData
         <tspan fill="#3776AB" opacity="0.7">P</tspan><tspan fill="#FFD43B" opacity="0.7">y</tspan><tspan fill="#008c9e">Vista</tspan>
       </text>
     </svg>
-    </span></div><div class='pv-metadata'><div class='pv-meta-row pv-copyable'><span class='pv-meta-row-label'>Bounds</span><button class='pv-copy-btn' title='Copy to clipboard' data-copy='(0.00711251109492439, 0.9743353646773737, 0.005363826679218642, 0.9990107710655535, 0.0036454659511145904, 0.9860339558519283)' onclick="navigator.clipboard.writeText(this.dataset.copy)">⧉</button><span class='pv-meta-entry'><span class='pv-meta-label'>X</span> [7.113e-03, 9.743e-01]</span><span class='pv-meta-entry'><span class='pv-meta-label'>Y</span> [5.364e-03, 9.990e-01]</span><span class='pv-meta-entry'><span class='pv-meta-label'>Z</span> [3.645e-03, 9.860e-01]</span></div><div class='pv-meta-row pv-copyable'><span class='pv-meta-row-label'>Cells</span><span class='pv-meta-entry'><span class='pv-meta-label'>verts</span> 100</span></div></div><ul class='pv-sections'></ul></div></div>
+    </span></div><div class='pv-metadata'><div class='pv-meta-row pv-copyable'><span class='pv-meta-row-label'>Bounds</span><button class='pv-copy-btn' title='Copy to clipboard' data-copy='(0.016150665072189208, 0.9919651026152129, 0.00883753860691483, 0.9962063388431078, 0.009202352589198992, 0.9793591127933694)' onclick="navigator.clipboard.writeText(this.dataset.copy)">⧉</button><span class='pv-meta-entry'><span class='pv-meta-label'>X</span> [1.615e-02, 9.920e-01]</span><span class='pv-meta-entry'><span class='pv-meta-label'>Y</span> [8.838e-03, 9.962e-01]</span><span class='pv-meta-entry'><span class='pv-meta-label'>Z</span> [9.202e-03, 9.794e-01]</span></div><div class='pv-meta-row pv-copyable'><span class='pv-meta-row-label'>Cells</span><span class='pv-meta-entry'><span class='pv-meta-label'>verts</span> 100</span></div></div><ul class='pv-sections'></ul></div></div>
     </div>
     <br />
     <br />
@@ -775,7 +775,7 @@ show some information about it, and plot its location among the mesh.
  .. code-block:: none
 
 
-    Cell (0x74d51a9d7820)
+    Cell (0x75aea2f09ae0)
       Type:        <CellType.HEXAHEDRON: 12>
       Linear:      True
       Dimension:   3
@@ -1121,7 +1121,7 @@ Note how this varies from assigning scalars to each point
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 2.985 seconds)
+   **Total running time of the script:** (0 minutes 2.286 seconds)
 
 
 .. _sphx_glr_download_tutorial_02_mesh_a_lesson_mesh.py:
